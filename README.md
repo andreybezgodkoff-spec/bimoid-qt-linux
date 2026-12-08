@@ -46,5 +46,4 @@ ALT Linux
 ```bash
 sudo rpm -i bimoidqt-1.0.7-alt1.x86_64.rpm
 # или через apt-get:
-```bash
 sudo apt-get install ./bimoidqt-1.0.7-alt1.x86_64.rpm
