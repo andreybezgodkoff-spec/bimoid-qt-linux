@@ -7,8 +7,8 @@
 Клиент создан для работы в корпоративных сетях, где используется мессенджер Bimoid,
 и собран под Astra Linux (Debian-based).
 
-- Версия: 1.0.6F
-- Платформа: Linux (Debian), Qt Widgets
+- Версия: 1.0.7
+- Платформа: Linux (Debian, ALT Linux), Qt Widgets.
 - Протокол: OBIMP
 
 ## Возможности
@@ -20,7 +20,10 @@
 - запросы и отзывы авторизации;
 - офлайн-сообщения;
 - локальная история переписки;
-- передача файлов (BEX 0x0007).
+- передача файлов (BEX 0x0007);
+- эмодзи (UTF-8);
+- автозапуск при старте системы;
+- отправка скриншота в один клик.
 
 ## Не реализовано
 
@@ -30,14 +33,18 @@
 
 ## Установка
 
-Скачайте `.deb`-пакет со страницы [Releases](https://github.com/andreybezgodkoff-spec/bimoid-qt-linux/releases/tag/v1.0.6F) и установите:
+Скачайте `.deb`-пакет со страницы [Releases](https://github.com/andreybezgodkoff-spec/bimoid-qt-linux/releases/tag/v1.0.7) и установите:
 
 ```bash
-sudo dpkg -i bimoidqt_1.0.6F_amd64.deb
+sudo dpkg -i bimoidqt_1.0.7_amd64.deb
 ```
-
 Если при установке не хватило зависимостей, выполните:
-
 ```bash
 sudo apt install -f
 ```
+ALT Linux
+```bash
+sudo rpm -i bimoidqt-1.0.7-alt1.x86_64.rpm
+# или через apt-get:
+```bash
+sudo apt-get install ./bimoidqt-1.0.7-alt1.x86_64.rpm
