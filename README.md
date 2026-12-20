@@ -35,10 +35,10 @@
 
 ## Установка
 
-Скачайте `.deb`-пакет со страницы [Releases](https://github.com/andreybezgodkoff-spec/bimoid-qt-linux/releases/tag/v1.0.9) и установите:
+Скачайте `.deb`-пакет со страницы [Releases](https://github.com/andreybezgodkoff-spec/bimoid-qt-linux/releases/tag/v1.1.1) и установите:
 
 ```bash
-sudo dpkg -i bimoidqt_1.0.9_amd64.deb
+sudo dpkg -i bimoidqt_1.1.1_amd64.deb
 ```
 Если при установке не хватило зависимостей, выполните:
 ```bash
@@ -46,6 +46,6 @@ sudo apt install -f
 ```
 ALT Linux
 ```bash
-sudo rpm -i bimoidqt-1.0.9-alt1.x86_64.rpm
+sudo rpm -i bimoidqt-1.1.1-alt1.x86_64.rpm
 # или через apt-get:
-sudo apt-get install ./bimoidqt-1.0.9-alt1.x86_64.rpm
+sudo apt-get install ./bimoidqt-1.1.1-alt1.x86_64.rpm
